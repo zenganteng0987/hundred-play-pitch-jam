@@ -1,8 +1,8 @@
 # Bottle Garden — The Hundred-Play Pitch Jam
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![Prize $2](https://img.shields.io/badge/prize-%242-22c55e)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![Node 22](https://img.shields.io/badge/node-22-339933)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![make.fun · u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/zenganteng0987/hundred-play-pitch-jam/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/zenganteng0987/hundred-play-pitch-jam/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
 Entry untuk [The Hundred-Play Pitch Jam](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd): satu pitch game original dalam tepat 4 baris — Name, Hook, Core loop, Why replay — yang ditulis program ini ke `/output/entry.txt`.
 
